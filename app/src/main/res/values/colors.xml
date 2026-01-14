@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="background_color">#FF121212</color>
+    <color name="text_color_amber">#FFFFAB00</color>
+    <color name="border_color_blue">#FF0091EA</color>
+    <color name="border_color_blue_dark">#002B7C</color>
+    <color name="button_color_green">#FF00C853</color>
+</resources>
