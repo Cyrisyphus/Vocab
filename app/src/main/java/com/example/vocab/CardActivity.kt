@@ -74,7 +74,7 @@ class CardActivity : AppCompatActivity() {
 
         lifecycleScope.launch {
             try {
-                val generativeModel = GenerativeModel(modelName = "gemini-2.5-flash", apiKey = BuildConfig.GEMINI_API_KEY)
+                val generativeModel = GenerativeModel(modelName = "gemini-flash-latest", apiKey = BuildConfig.GEMINI_API_KEY)
                 val prompt = AiPrompts.createCardPrompt(word)
                 val response = generativeModel.generateContent(prompt)
                 val card = parseJsonToWordCard(response.text, word)
